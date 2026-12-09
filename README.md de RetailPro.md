@@ -9,7 +9,7 @@ Los scripts disponibles constituyen una práctica de modelado relacional y consu
 - **Microsoft SQL Server (T-SQL):** lenguaje y motor para los que se escribieron los scripts.
 - **SQL Server Management Studio (SSMS):** opción para ejecutar y revisar las consultas, si se dispone de SQL Server.
 - **GitHub:** repositorio para almacenar y documentar los archivos.
-- **Microsoft Copilot:** apoyo para revisar documentación e interpretar resultados, con validación manual.
+- **Claude:** apoyo para revisar documentación e interpretar resultados, con validación manual.
 
 ## Archivos principales
 - `ventas_tech_db.sql`: crea la base `Ventas_Tech_DB`, define cuatro tablas (`categorias`, `clientes`, `productos`, `ventas`), carga datos de ejemplo y ejecuta consultas de validación.
